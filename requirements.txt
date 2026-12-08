@@ -1,0 +1,15 @@
+jobdrop
+openpyxl
+pandas
+streamlit
+regex>=2026.2.28
+pydantic
+beautifulsoup4
+requests
+markdownify
+numpy
+tls-client
+curl-cffi
+camoufox
+selenium-driverless
+zendriver
